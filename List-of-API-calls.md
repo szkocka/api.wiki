@@ -13,10 +13,6 @@ Response: `{}`
 Request: `{}`
 Response: `{}`
 
-* `/researches/{id}/forums`  **GET**  Return list of forums for given research.
-Request: `{}`
-Response: `{}`
-
 * `/researches?keyword={keyword}&active={true}`  **GET**   
 Response: `{}`
 
