@@ -1,9 +1,9 @@
 
-* `/research/{id}`  **GET**  Create new research.   
+* `/research/{id}`  **GET**  
 Request: `{}`  
 Response: `{}`
 
-* `/researches`  **POST**   
+* `/researches`  **POST** Create new research.   
 Request: `{}`  
 Response: `{}`
 
