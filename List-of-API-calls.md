@@ -1,6 +1,8 @@
+* `/research/{id}`  **GET**   
+Response: `{}`
 
-* `/research/{id}`  **GET**  
-Request: `{}`  
+* `/research/{id}`  **PUT**   
+Request: `{}`
 Response: `{}`
 
 * `/researches`  **POST** Create new research.   
@@ -8,18 +10,16 @@ Request: `{}`
 Response: `{}`
 
 * `/researches?keyword={keyword}&active={true}`  **GET**   
-Request: `{}`  
 Response: `{}`
 
 * `/research/{id}/join` **POST**  
 Request: `{}`  
 Response: `{}`
 
-* `/news` **GET** Returns latest news  
-Request: `{}`  
+* `/news?page={0}&size={10}` **GET** Returns latest news  
 Response: `{}`
 
 * `/news` **POST** Add new news  
-Request: `{}`  
+Request: `{"title": "Some title", "body": "Some body"}`  
 Response: `{}`
 
