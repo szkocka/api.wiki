@@ -40,6 +40,9 @@ Response: `{}`
 Request: `{"subject": "Forum subject"}`
 Response: `{}`
 
+* `/researches/{id}/forums`  **GET**  Return forums for research.
+Response: `{}`
+
 ### News API
 
 * `/news?page={0}&size={10}` **GET** Returns latest news  
