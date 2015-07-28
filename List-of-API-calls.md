@@ -7,6 +7,10 @@ Response: `{}`
 Request: `{}`  
 Response: `{}`
 
+* `/researches?keyword={keyword}&active={true}`  **GET**   
+Request: `{}`  
+Response: `{}`
+
 * `/research/{id}/join` **POST**  
 Request: `{}`  
 Response: `{}`
