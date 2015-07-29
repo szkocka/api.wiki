@@ -11,7 +11,8 @@ Request: `{"name": "UserName", "email": "UserEmail", "password": "pass"}`
 Response: `{"token": "..token.."}`
 
 * `/users/me` **GET** Return current user profile  
-Response: `{
+Response:  
+ `{
     "_id": "55b8f992b095cda23dddd695", 
     "email": "test5@gmail.con", 
     "name": "Test5", 
