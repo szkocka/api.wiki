@@ -1,7 +1,25 @@
+### Auth API
+
+* `/auth/local` **GET** Authenticate user  
+Request: `{"email": "UserEmail", "password": "pass"}`  
+Response: `{"token": "..token.."}`
+
 ### User API
 
-### Research API
+* `/users` **POST** Create new user    
+Request: `{"name": "UserName", "email": "UserEmail", "password": "pass"}`    
+Response: `{"token": "..token.."}`
 
+* `/users/me` **GET** Return current user profile  
+Response: `{
+    "_id": "55b8f992b095cda23dddd695", 
+    "email": "test5@gmail.con", 
+    "name": "Test5", 
+    "provider": "local", 
+    "role": "user"
+}`
+
+### Research API
 * `/researches`  **POST** Create new research.   
 Request: `{}`  
 Response: `{}`
