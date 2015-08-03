@@ -60,9 +60,9 @@ Response: `{}`
 
 ### News API
 
-* `/news?page={0}&size={10}` **GET** Returns latest news  
+* `/news` **GET** Returns latest news  
 Response: `{}`
 
 * `/news` **POST** Add new news  
 Request: `{"title": "Some title", "body": "Some body"}`  
-Response: `{}`
+Response: `{"news_id": "5346356453535"}`
