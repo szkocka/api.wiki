@@ -1,40 +1,71 @@
 ### Auth API
 
 * `/auth/local` **GET** Authenticate user  
-Request: `{"email": "UserEmail", "password": "pass"}`  
-Response: `{"token": "..token.."}`
+``` javascript
+//Request 
+{
+ "email": "UserEmail",
+ "password": "pass"
+}
+
+//Response 200
+{
+ "token":"eyJhbGciOiJIUzI1NiIsImV4cCI6MTQzODY1MDQ4MSwiaWF0IjoxNDM4NjE0NDgxfQ.IjU1YmY3MDMyYjA5NWNkNmI3ZDAzNDZhYyI.xV9uFl_pMN2xviYxkiNapLzIBzRANVfYR2TDzv5vPWg"
+}
+```
 
 ### User API
 
 * `/users` **POST** Create new user    
-Request: `{"name": "UserName", "email": "UserEmail", "password": "pass"}`    
-Response: `{"token": "..token.."}`
+``` javascript
+//Request
+{
+    "name": "UserName",
+    "email": "UserEmail",
+    "password": "pass"
+}
 
+//Response 201
+{
+ "token":"eyJhbGciOiJIUzI1NiIsImV4cCI6MTQzODY1MDQ4MSwiaWF0IjoxNDM4NjE0NDgxfQ.IjU1YmY3MDMyYjA5NWNkNmI3ZDAzNDZhYyI.xV9uFl_pMN2xviYxkiNapLzIBzRANVfYR2TDzv5vPWg"
+}
+```
 * `/users/me` **GET** Return current user profile  
-Response:  
- `{
+``` javascript
+//Response 200
+{
     "_id": "55b8f992b095cda23dddd695", 
     "email": "test5@gmail.con", 
     "name": "Test5", 
     "provider": "local", 
     "role": "user"
-}`
+}
+```
 
 ### Research API
-* `/researches`  **POST** Create new research.   
-Request: ` {
-   "title": "title1",
-   "tags": ["1", "2", "3"],
-   "area": "area1",
-   "description": {
-       "brief": "short1",
-       "detailed": "long1"
-    }
-}`  
-Response: `{"research_id": "55bf7a00b095cdb815232133"}`
+* `/researches`  **POST** Create new research.
+``` javascript
+// Request
+{
+    "title": "title1",
+    "tags": ["1", "2", "3"],
+    "area": "area1",
+    "description": {
+        "brief": "short1",
+        "detailed": "long1"
+     }
+}
 
-* `/researches/{id}`  **GET**   
-Response: `{
+//Response 201
+{
+    "research_id": "55bf7a00b095cdb815232133"
+}
+```
+
+* `/researches/{id}`  **GET**
+``` javascript   
+//Response 200
+{
     "_id": "55bf7a67b095cdb815232134", 
     "area": "area2", 
     "created": "2015-08-03 17:27:51.719000",
@@ -50,13 +81,14 @@ Response: `{
     ], 
     "title": "title2"
 }`
+```
 
 * `/researches/{id}`  **PUT**   
-Request: `{}`
-Response: `{}`
 
 * `/researches`  **GET**   
-Response: `{
+``` javascript
+//Response:
+{
     "researches": [
         {
             "_id": "55bf7a00b095cdb815232133", 
@@ -92,23 +124,18 @@ Response: `{
             "title": "title2"
         }
     ]
-}`
+}
+```
 
 * `/researches/{id}/join` **POST**  
-Request: `{}`  
-Response: `{}`
 
 * `/researches/{id}/invite` **POST**  
-Request: `{}`  
-Response: `{}`
 
 ### Forum API
 
 * `/researches/forums/{forum-id}`  **GET**  Return forum.
-Response: `{}`
 
 * `/researches/forums/{forum-id}`  **POST**  Add message to forum.
-Response: `{}`
 
 * `/researches/{id}/forums`  **POST**  Add new forum for given research.
 Request: `{"subject": "Forum subject"}`
@@ -119,8 +146,10 @@ Response: `{}`
 
 ### News API
 
-* `/news` **GET** Returns latest news  
-Response: `{
+* `/news` **GET** Returns latest news
+``` javascript
+// Response: 
+{
         "news":
         [
             {
@@ -145,9 +174,19 @@ Response: `{
                 "title": "Some title 3"
             }
         ]
-    }
-`
+}
+```
 
 * `/news` **POST** Add new news  
-Request: `{"title": "Some title", "body": "Some body"}`  
-Response: `{"news_id": "55bf7350b095cd8bc1fb81d3"}`
+```javascript
+//Request
+{
+    "title": "Some title",
+    "body": "Some body"
+}
+
+//Response 201
+{
+    "news_id": "55bf7350b095cd8bc1fb81d3"
+}
+```
