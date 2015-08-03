@@ -22,8 +22,16 @@ Response:
 
 ### Research API
 * `/researches`  **POST** Create new research.   
-Request: `{}`  
-Response: `{}`
+Request: ` {
+   "title": "title1",
+   "tags": ["1", "2", "3"],
+   "area": "area1",
+   "description": {
+       "brief": "short1",
+       "detailed": "long1"
+    }
+}`  
+Response: `{"research_id": "55bf7a00b095cdb815232133"}`
 
 * `/researches/{id}`  **GET**   
 Response: `{}`
@@ -32,7 +40,7 @@ Response: `{}`
 Request: `{}`
 Response: `{}`
 
-* `/researches?keyword={keyword}&active={true}`  **GET**   
+* `/researches`  **GET**   
 Response: `{}`
 
 * `/researches/{id}/join` **POST**  
@@ -61,8 +69,34 @@ Response: `{}`
 ### News API
 
 * `/news` **GET** Returns latest news  
-Response: `{}`
+Response: `{
+        "news":
+        [
+            {
+                "_id": "55bf7378b095cd8bc1fb81d4",
+                "body": "Some body 1",
+                "createBy": "55bf7032b095cd6b7d0346ac",
+                "created": "2015-08-03 16:58:16.982000",
+                "title": "Some title 1"
+            },
+            {
+                "_id": "55bf7382b095cd8bc1fb81d5",
+                "body": "Some body 2",
+                "createBy": "55bf7032b095cd6b7d0346ac",
+                "created": "2015-08-03 16:58:26.322000",
+                "title": "Some title 2"
+            },
+            {
+                "_id": "55bf73bbb095cd8bc1fb81d6",
+                "body": "Some body 3",
+                "createBy": "55bf7032b095cd6b7d0346ac",
+                "created": "2015-08-03 16:59:23.839000",
+                "title": "Some title 3"
+            }
+        ]
+    }
+`
 
 * `/news` **POST** Add new news  
 Request: `{"title": "Some title", "body": "Some body"}`  
-Response: `{"news_id": "5346356453535"}`
+Response: `{"news_id": "55bf7350b095cd8bc1fb81d3"}`
