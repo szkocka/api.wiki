@@ -37,7 +37,7 @@ Response: `{"research_id": "55bf7a00b095cdb815232133"}`
 Response: `{
     "_id": "55bf7a67b095cdb815232134", 
     "area": "area2", 
-    "created": "2015-08-03 17:27:51.719000", 
+    "created": "2015-08-03 17:27:51.719000",
     "description": {
         "brief": "short2", 
         "detailed": "long2"
