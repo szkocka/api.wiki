@@ -34,14 +34,65 @@ Request: ` {
 Response: `{"research_id": "55bf7a00b095cdb815232133"}`
 
 * `/researches/{id}`  **GET**   
-Response: `{}`
+Response: `{
+    "_id": "55bf7a67b095cdb815232134", 
+    "area": "area2", 
+    "created": "2015-08-03 17:27:51.719000", 
+    "description": {
+        "brief": "short2", 
+        "detailed": "long2"
+    }, 
+    "researchers": [], 
+    "supervisor": "55bf7032b095cd6b7d0346ac", 
+    "tags": [
+        "1", 
+        "3"
+    ], 
+    "title": "title2"
+}`
 
 * `/researches/{id}`  **PUT**   
 Request: `{}`
 Response: `{}`
 
 * `/researches`  **GET**   
-Response: `{}`
+Response: `{
+    "researches": [
+        {
+            "_id": "55bf7a00b095cdb815232133", 
+            "area": "area1", 
+            "created": "2015-08-03 17:26:08.389000", 
+            "description": {
+                "brief": "short1", 
+                "detailed": "long1"
+            }, 
+            "researchers": [], 
+            "supervisor": "55bf7032b095cd6b7d0346ac", 
+            "tags": [
+                "1", 
+                "2", 
+                "3"
+            ], 
+            "title": "title1"
+        }, 
+        {
+            "_id": "55bf7a67b095cdb815232134", 
+            "area": "area2", 
+            "created": "2015-08-03 17:27:51.719000", 
+            "description": {
+                "brief": "short2", 
+                "detailed": "long2"
+            }, 
+            "researchers": [], 
+            "supervisor": "55bf7032b095cd6b7d0346ac", 
+            "tags": [
+                "1", 
+                "3"
+            ], 
+            "title": "title2"
+        }
+    ]
+}`
 
 * `/researches/{id}/join` **POST**  
 Request: `{}`  
