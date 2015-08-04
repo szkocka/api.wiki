@@ -134,16 +134,96 @@
 ### Forum API
 
 * `/researches/forums/{forum-id}`  **GET**  Return forum.
-
+``` javascript
+//Response
+{
+    "forum": {
+        "_id": "55c08c11b095cd60eca54917", 
+        "createBy": "55bf7032b095cd6b7d0346ac", 
+        "created": "2015-08-04 12:55:29.284000", 
+        "research": "55bf7a00b095cdb815232133", 
+        "subject": "forum_1"
+    }, 
+    "messages": [
+        {
+            "_id": "55c08da9b095cd57883ff8e6", 
+            "createBy": "55bf7032b095cd6b7d0346ac", 
+            "created": "2015-08-04 13:02:17.220000", 
+            "forum": "55c08c11b095cd60eca54917", 
+            "message": "message_1"
+        }, 
+        {
+            "_id": "55c08db2b095cd57883ff8e7", 
+            "createBy": "55bf7032b095cd6b7d0346ac", 
+            "created": "2015-08-04 13:02:26.555000", 
+            "forum": "55c08c11b095cd60eca54917", 
+            "message": "message_2"
+        }, 
+        {
+            "_id": "55c08db8b095cd57883ff8e8", 
+            "createBy": "55bf7032b095cd6b7d0346ac", 
+            "created": "2015-08-04 13:02:32.818000", 
+            "forum": "55c08c11b095cd60eca54917", 
+            "message": "message_3"
+        }, 
+        {
+            "_id": "55c08dbcb095cd57883ff8e9", 
+            "createBy": "55bf7032b095cd6b7d0346ac", 
+            "created": "2015-08-04 13:02:36.452000", 
+            "forum": "55c08c11b095cd60eca54917", 
+            "message": "message_4"
+        }
+    ]
+}
+```
 * `/researches/forums/{forum-id}`  **POST**  Add message to forum.
+``` javascript
+//Request
+{ 
+    "message": "message_4"
+}
+
+//Response
+{
+    "message_id": "55c08dbcb095cd57883ff8e9"
+}
+```
 
 * `/researches/{id}/forums`  **POST**  Add new forum for given research.
-Request: `{"subject": "Forum subject"}`
-Response: `{}`
+``` javascript
+//Request
+{ 
+    "subject": "forum_1"
+}
+
+//Response
+{
+    "forum_id": "55c08c11b095cd60eca54917"
+}
+```
 
 * `/researches/{id}/forums`  **GET**  Return forums for research.
-Response: `{}`
-
+``` javascript
+//Response
+{
+    "forums": [
+        {
+            "_id": "55c08c11b095cd60eca54917", 
+            "createBy": "55bf7032b095cd6b7d0346ac", 
+            "created": "2015-08-04 12:55:29.284000", 
+            "research": "55bf7a00b095cdb815232133", 
+            "subject": "forum_1"
+        }, 
+        {
+            "_id": "55c08c9ab095cd60eca54918", 
+            "createBy": "55bf7032b095cd6b7d0346ac", 
+            "created": "2015-08-04 12:57:46.954000", 
+            "research": "55bf7a00b095cdb815232133", 
+            "subject": "forum_2"
+        }
+    ]
+}
+```
 ### News API
 
 * `/news` **GET** Returns latest news
