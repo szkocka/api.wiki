@@ -96,122 +96,103 @@
 ``` javascript
 //Response:
 {
-    "researches": [
-        {
-            "area": "area1",
-            "created": "2015-08-24 15:34:32",
-            "description": {
-                "brief": "Brief Desc 1",
-                "detailed": "Detailed Desc 1"
-            },
-            "researchers": [],
-            "status": "active",
-            "supervisor": {
-                "email": "kavf.mukola@gmail.com",
-                "id": "55db0f099591cc0d5c962573",
-                "name": "MyName2"
-            },
-            "tags": [
-                "t1",
-                "t2",
-                "t3"
-            ],
-            "title": "TestResearch2"
-        },
-        {
-            "area": "area2",
-            "created": "2015-08-24 15:34:41",
-            "description": {
-                "brief": "Brief Desc 2",
-                "detailed": "Detailed Desc 2"
-            },
-            "researchers": [
-                "kavf.mukola@gmail.com"
-            ],
-            "status": "inactive",
-            "supervisor": {
-                "email": "kavf.mukola@gmail.com",
-                "id": "55db0f099591cc0d5c962573",
-                "name": "MyName2"
-            },
-            "tags": [
-                "t1",
-                "t2"
-            ],
-            "title": "TestResearch2"
-        },
-        {
-            "area": "area1",
-            "created": "2015-09-03 00:47:16",
-            "description": {
-                "brief": "Brief Desc 1",
-                "detailed": "Detailed Desc 1"
-            },
-            "researchers": [],
-            "status": "active",
-            "supervisor": {
-                "email": "m1@gmail.com",
-                "id": "55e76cea9591cc06082dcb2e",
-                "name": "User1"
-            },
-            "tags": [
-                "t1",
-                "t2",
-                "t3"
-            ],
-            "title": "TestResearch1"
-        },
-        {
-            "area": "area1",
-            "created": "2015-09-03 00:47:39",
-            "description": {
-                "brief": "Brief Desc 1",
-                "detailed": "Detailed Desc 1"
-            },
-            "researchers": [
-                "m2@gmail.com"
-            ],
-            "status": "active",
-            "supervisor": {
-                "email": "m1@gmail.com",
-                "id": "55e76cea9591cc06082dcb2e",
-                "name": "User1"
-            },
-            "tags": [
-                "t1",
-                "t2",
-                "t3"
-            ],
-            "title": "TestResearch1"
-        },
-        {
-            "area": "area2",
-            "created": "2015-09-03 01:08:40",
-            "description": {
-                "brief": "Brief Desc 2",
-                "detailed": "Detailed Desc 2"
-            },
-            "researchers": [],
-            "status": "active",
-            "supervisor": {
-                "email": "m1@gmail.com",
-                "id": "55e76cea9591cc06082dcb2e",
-                "name": "User1"
-            },
-            "tags": [
-                "t1",
-                "t2",
-                "t3"
-            ],
-            "title": "TestResearch2"
-        }
-    ]
+  "researches": [
+    {
+      "_id": "55e76e649591cc06082dcb31",
+      "area": "area1",
+      "created": "2015-09-03 00:47:16",
+      "description": {
+        "brief": "Brief Desc 1",
+        "detailed": "Detailed Desc 1"
+      },
+      "researchers": [],
+      "status": "active",
+      "supervisor": {
+        "email": "m1@gmail.com",
+        "id": "55e76cea9591cc06082dcb2e",
+        "name": "User1"
+      },
+      "tags": [
+        "t1",
+        "t2",
+        "t3"
+      ],
+      "title": "TestResearch1"
+    },
+    {
+      "_id": "55e76e7b9591cc06082dcb32",
+      "area": "area1",
+      "created": "2015-09-03 00:47:39",
+      "description": {
+        "brief": "Brief Desc 1",
+        "detailed": "Detailed Desc 1"
+      },
+      "researchers": [
+        "m2@gmail.com"
+      ],
+      "status": "active",
+      "supervisor": {
+        "email": "m1@gmail.com",
+        "id": "55e76cea9591cc06082dcb2e",
+        "name": "User1"
+      },
+      "tags": [
+        "t1",
+        "t2",
+        "t3"
+      ],
+      "title": "TestResearch1"
+    },
+    {
+      "_id": "55e773689591cc06082dcb33",
+      "area": "area2",
+      "created": "2015-09-03 01:08:40",
+      "description": {
+        "brief": "Brief Desc 2",
+        "detailed": "Detailed Desc 2"
+      },
+      "researchers": [],
+      "status": "active",
+      "supervisor": {
+        "email": "m1@gmail.com",
+        "id": "55e76cea9591cc06082dcb2e",
+        "name": "User1"
+      },
+      "tags": [
+        "t1",
+        "t2",
+        "t3"
+      ],
+      "title": "TestResearch2"
+    }
+  ]
 }
 ```
 
 * `/researches/{id}/join` **POST**  
+```javascript
+//Request
+{
+    "text": "DEF"
+}
+//Response
+{
+  "message": "Request to join was send to m1@gmail.com"
+}
+```
 
-* `/researches/{id}/invite` **POST**  
+* `/researches/{id}/invite` **POST** 
+```javascript
+//Request
+{
+    "text": "DEF",
+    "email":"m2@gmail.com"
+}
+//Response
+{
+  "message": "Invitation send to m2@gmail.com"
+}
+```
 
 ### Forum API
 
