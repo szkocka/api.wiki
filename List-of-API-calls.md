@@ -217,40 +217,46 @@
 //Response 200:
 {
     "forum": {
-        "_id": "55c08c11b095cd60eca54917", 
-        "createBy": "55bf7032b095cd6b7d0346ac", 
-        "created": "2015-08-04 12:55:29.284000", 
-        "research": "55bf7a00b095cdb815232133", 
-        "subject": "forum_1"
-    }, 
+        "_id": "55e77b439591cc1028c321ff",
+        "created": "2015-09-03 01:42:11",
+        "createdBy": {
+            "email": "m2@gmail.com",
+            "id": "55e76d169591cc06082dcb2f",
+            "name": "User2"
+        },
+        "research": "55e76e7b9591cc06082dcb32",
+        "subject": "qaswedfrtg"
+    },
     "messages": [
         {
-            "_id": "55c08da9b095cd57883ff8e6", 
-            "createBy": "55bf7032b095cd6b7d0346ac", 
-            "created": "2015-08-04 13:02:17.220000", 
-            "forum": "55c08c11b095cd60eca54917", 
-            "message": "message_1"
-        }, 
+            "_id": "55e77d059591cc1028c32201",
+            "created": "2015-09-03 01:49:41",
+            "createdBy": {
+                "email": "m2@gmail.com",
+                "id": "55e76d169591cc06082dcb2f",
+                "name": "User2"
+            },
+            "message": "pol"
+        },
         {
-            "_id": "55c08db2b095cd57883ff8e7", 
-            "createBy": "55bf7032b095cd6b7d0346ac", 
-            "created": "2015-08-04 13:02:26.555000", 
-            "forum": "55c08c11b095cd60eca54917", 
-            "message": "message_2"
-        }, 
+            "_id": "55e77d0c9591cc1028c32202",
+            "created": "2015-09-03 01:49:48",
+            "createdBy": {
+                "email": "m2@gmail.com",
+                "id": "55e76d169591cc06082dcb2f",
+                "name": "User2"
+            },
+            "message": "p2l"
+        },
         {
-            "_id": "55c08db8b095cd57883ff8e8", 
-            "createBy": "55bf7032b095cd6b7d0346ac", 
-            "created": "2015-08-04 13:02:32.818000", 
-            "forum": "55c08c11b095cd60eca54917", 
-            "message": "message_3"
-        }, 
-        {
-            "_id": "55c08dbcb095cd57883ff8e9", 
-            "createBy": "55bf7032b095cd6b7d0346ac", 
-            "created": "2015-08-04 13:02:36.452000", 
-            "forum": "55c08c11b095cd60eca54917", 
-            "message": "message_4"
+            "_id": "55e77d1d9591cc1028c32203",
+            "created": "2015-09-03 01:50:05",
+            "createdBy": {
+                "email": "m1@gmail.com",
+                "id": "55e76cea9591cc06082dcb2e",
+                "name": "User1"
+            },
+            "message": "p2l"
         }
     ]
 }
@@ -285,22 +291,30 @@
 ``` javascript
 //Response 200:
 {
-    "forums": [
-        {
-            "_id": "55c08c11b095cd60eca54917", 
-            "createBy": "55bf7032b095cd6b7d0346ac", 
-            "created": "2015-08-04 12:55:29.284000", 
-            "research": "55bf7a00b095cdb815232133", 
-            "subject": "forum_1"
-        }, 
-        {
-            "_id": "55c08c9ab095cd60eca54918", 
-            "createBy": "55bf7032b095cd6b7d0346ac", 
-            "created": "2015-08-04 12:57:46.954000", 
-            "research": "55bf7a00b095cdb815232133", 
-            "subject": "forum_2"
-        }
-    ]
+  "forums": [
+    {
+      "_id": "55e77b439591cc1028c321ff",
+      "created": "2015-09-03 01:42:11",
+      "createdBy": {
+        "email": "m2@gmail.com",
+        "id": "55e76d169591cc06082dcb2f",
+        "name": "User2"
+      },
+      "research": "55e76e7b9591cc06082dcb32",
+      "subject": "qaswedfrtg"
+    },
+    {
+      "_id": "55e77b599591cc1028c32200",
+      "created": "2015-09-03 01:42:33",
+      "createdBy": {
+        "email": "m1@gmail.com",
+        "id": "55e76cea9591cc06082dcb2e",
+        "name": "User1"
+      },
+      "research": "55e76e7b9591cc06082dcb32",
+      "subject": "qaswedfrtg"
+    }
+  ]
 }
 ```
 ### News API
