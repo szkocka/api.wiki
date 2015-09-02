@@ -66,20 +66,27 @@
 ``` javascript   
 //Response 200
 {
-    "_id": "55bf7a67b095cdb815232134", 
-    "area": "area2", 
-    "created": "2015-08-03 17:27:51.719000",
-    "description": {
-        "brief": "short2", 
-        "detailed": "long2"
-    }, 
-    "researchers": [], 
-    "supervisor": "55bf7032b095cd6b7d0346ac", 
-    "tags": [
-        "1", 
-        "3"
-    ], 
-    "title": "title2"
+  "area": "area1",
+  "created": "2015-09-03 00:47:39",
+  "description": {
+    "brief": "Brief Desc 1",
+    "detailed": "Detailed Desc 1"
+  },
+  "researchers": [
+    "m2@gmail.com"
+  ],
+  "status": "active",
+  "supervisor": {
+    "email": "m1@gmail.com",
+    "id": "55e76cea9591cc06082dcb2e",
+    "name": "User1"
+  },
+  "tags": [
+    "t1",
+    "t2",
+    "t3"
+  ],
+  "title": "TestResearch1"
 }`
 ```
 
