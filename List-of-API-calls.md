@@ -91,10 +91,26 @@
 ```
 
 * `/researches/{id}`  **PUT**   
-
+```javascript
+//Request
+{
+    "title": "TestResearch2",
+    "tags": ["t1", "t2"],
+    "area": "area2",
+    "description": {
+        "brief": "Brief Desc 2",
+        "detailed": "Detailed Desc 2"
+    },
+    "status": "inactive"
+}
+//Response 200:
+{
+  "research_id": "55e76e7b9591cc06082dcb32"
+}
+```
 * `/researches`  **GET**   
 ``` javascript
-//Response:
+//Response 200:
 {
   "researches": [
     {
@@ -175,7 +191,7 @@
 {
     "text": "DEF"
 }
-//Response
+//Response 200:
 {
   "message": "Request to join was send to m1@gmail.com"
 }
@@ -188,7 +204,7 @@
     "text": "DEF",
     "email":"m2@gmail.com"
 }
-//Response
+//Response 200:
 {
   "message": "Invitation send to m2@gmail.com"
 }
@@ -198,7 +214,7 @@
 
 * `/researches/forums/{forum-id}`  **GET**  Return forum.
 ``` javascript
-//Response
+//Response 200:
 {
     "forum": {
         "_id": "55c08c11b095cd60eca54917", 
@@ -246,7 +262,7 @@
     "message": "message_4"
 }
 
-//Response
+//Response 200:
 {
     "message_id": "55c08dbcb095cd57883ff8e9"
 }
@@ -259,7 +275,7 @@
     "subject": "forum_1"
 }
 
-//Response
+//Response 201:
 {
     "forum_id": "55c08c11b095cd60eca54917"
 }
@@ -267,7 +283,7 @@
 
 * `/researches/{id}/forums`  **GET**  Return forums for research.
 ``` javascript
-//Response
+//Response 200:
 {
     "forums": [
         {
@@ -291,7 +307,7 @@
 
 * `/news` **GET** Returns latest news
 ``` javascript
-// Response: 
+// Response 200: 
 {
         "news":
         [
@@ -328,7 +344,7 @@
     "body": "Some body"
 }
 
-//Response 201
+//Response 201:
 {
     "news_id": "55bf7350b095cd8bc1fb81d3"
 }
