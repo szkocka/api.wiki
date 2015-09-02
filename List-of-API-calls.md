@@ -98,37 +98,112 @@
 {
     "researches": [
         {
-            "_id": "55bf7a00b095cdb815232133", 
-            "area": "area1", 
-            "created": "2015-08-03 17:26:08.389000", 
+            "area": "area1",
+            "created": "2015-08-24 15:34:32",
             "description": {
-                "brief": "short1", 
-                "detailed": "long1"
-            }, 
-            "researchers": [], 
-            "supervisor": "55bf7032b095cd6b7d0346ac", 
+                "brief": "Brief Desc 1",
+                "detailed": "Detailed Desc 1"
+            },
+            "researchers": [],
+            "status": "active",
+            "supervisor": {
+                "email": "kavf.mukola@gmail.com",
+                "id": "55db0f099591cc0d5c962573",
+                "name": "MyName2"
+            },
             "tags": [
-                "1", 
-                "2", 
-                "3"
-            ], 
-            "title": "title1"
-        }, 
+                "t1",
+                "t2",
+                "t3"
+            ],
+            "title": "TestResearch2"
+        },
         {
-            "_id": "55bf7a67b095cdb815232134", 
-            "area": "area2", 
-            "created": "2015-08-03 17:27:51.719000", 
+            "area": "area2",
+            "created": "2015-08-24 15:34:41",
             "description": {
-                "brief": "short2", 
-                "detailed": "long2"
-            }, 
-            "researchers": [], 
-            "supervisor": "55bf7032b095cd6b7d0346ac", 
+                "brief": "Brief Desc 2",
+                "detailed": "Detailed Desc 2"
+            },
+            "researchers": [
+                "kavf.mukola@gmail.com"
+            ],
+            "status": "inactive",
+            "supervisor": {
+                "email": "kavf.mukola@gmail.com",
+                "id": "55db0f099591cc0d5c962573",
+                "name": "MyName2"
+            },
             "tags": [
-                "1", 
-                "3"
-            ], 
-            "title": "title2"
+                "t1",
+                "t2"
+            ],
+            "title": "TestResearch2"
+        },
+        {
+            "area": "area1",
+            "created": "2015-09-03 00:47:16",
+            "description": {
+                "brief": "Brief Desc 1",
+                "detailed": "Detailed Desc 1"
+            },
+            "researchers": [],
+            "status": "active",
+            "supervisor": {
+                "email": "m1@gmail.com",
+                "id": "55e76cea9591cc06082dcb2e",
+                "name": "User1"
+            },
+            "tags": [
+                "t1",
+                "t2",
+                "t3"
+            ],
+            "title": "TestResearch1"
+        },
+        {
+            "area": "area1",
+            "created": "2015-09-03 00:47:39",
+            "description": {
+                "brief": "Brief Desc 1",
+                "detailed": "Detailed Desc 1"
+            },
+            "researchers": [
+                "m2@gmail.com"
+            ],
+            "status": "active",
+            "supervisor": {
+                "email": "m1@gmail.com",
+                "id": "55e76cea9591cc06082dcb2e",
+                "name": "User1"
+            },
+            "tags": [
+                "t1",
+                "t2",
+                "t3"
+            ],
+            "title": "TestResearch1"
+        },
+        {
+            "area": "area2",
+            "created": "2015-09-03 01:08:40",
+            "description": {
+                "brief": "Brief Desc 2",
+                "detailed": "Detailed Desc 2"
+            },
+            "researchers": [],
+            "status": "active",
+            "supervisor": {
+                "email": "m1@gmail.com",
+                "id": "55e76cea9591cc06082dcb2e",
+                "name": "User1"
+            },
+            "tags": [
+                "t1",
+                "t2",
+                "t3"
+            ],
+            "title": "TestResearch2"
         }
     ]
 }
