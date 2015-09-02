@@ -2,7 +2,7 @@
 
 * `/auth/local` **GET** Authenticate user  
 ``` javascript
-//Request 
+//Request:
 {
  "email": "UserEmail",
  "password": "pass"
@@ -18,7 +18,7 @@
 
 * `/users` **POST** Create new user    
 ``` javascript
-//Request
+//Request:
 {
     "name": "UserName",
     "email": "UserEmail",
@@ -45,7 +45,7 @@
 ### Research API
 * `/researches`  **POST** Create new research.
 ``` javascript
-// Request
+// Request:
 {
     "title": "title1",
     "tags": ["1", "2", "3"],
@@ -92,7 +92,7 @@
 
 * `/researches/{id}`  **PUT**  Updates research
 ```javascript
-//Request
+//Request:
 {
     "title": "TestResearch2",
     "tags": ["t1", "t2"],
@@ -185,9 +185,9 @@
 }
 ```
 
-* `/researches/{id}/join` **POST** Request ti join research
+* `/researches/{id}/join` **POST** Request to join research
 ```javascript
-//Request
+//Request:
 {
     "text": "DEF"
 }
@@ -263,7 +263,7 @@
 ```
 * `/researches/forums/{forum-id}`  **POST**  Add message to forum.
 ``` javascript
-//Request
+//Request:
 { 
     "message": "message_4"
 }
@@ -276,7 +276,7 @@
 
 * `/researches/{id}/forums`  **POST**  Add new forum for given research.
 ``` javascript
-//Request
+//Request:
 { 
     "subject": "forum_1"
 }
@@ -363,7 +363,7 @@
 
 * `/news` **POST** Add new news  
 ```javascript
-//Request
+//Request:
 {
     "title": "Some title",
     "body": "Some body"
