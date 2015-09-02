@@ -8,7 +8,7 @@
  "password": "pass"
 }
 
-//Response 200
+//Response 200:
 {
  "token":"eyJhbGciOiJIUzI1NiIsImV4cCI6MTQzODY1MDQ4MSwiaWF0IjoxNDM4NjE0NDgxfQ.IjU1YmY3MDMyYjA5NWNkNmI3ZDAzNDZhYyI.xV9uFl_pMN2xviYxkiNapLzIBzRANVfYR2TDzv5vPWg"
 }
@@ -25,14 +25,14 @@
     "password": "pass"
 }
 
-//Response 201
+//Response 201:
 {
  "token":"eyJhbGciOiJIUzI1NiIsImV4cCI6MTQzODY1MDQ4MSwiaWF0IjoxNDM4NjE0NDgxfQ.IjU1YmY3MDMyYjA5NWNkNmI3ZDAzNDZhYyI.xV9uFl_pMN2xviYxkiNapLzIBzRANVfYR2TDzv5vPWg"
 }
 ```
 * `/users/me` **GET** Return current user profile  
 ``` javascript
-//Response 200
+//Response 200:
 {
     "_id": "55b8f992b095cda23dddd695", 
     "email": "test5@gmail.con", 
@@ -56,15 +56,15 @@
      }
 }
 
-//Response 201
+//Response 201:
 {
     "research_id": "55bf7a00b095cdb815232133"
 }
 ```
 
-* `/researches/{id}`  **GET**
+* `/researches/{id}`  **GET** Returns research details
 ``` javascript   
-//Response 200
+//Response 200:
 {
   "area": "area1",
   "created": "2015-09-03 00:47:39",
@@ -90,7 +90,7 @@
 }`
 ```
 
-* `/researches/{id}`  **PUT**   
+* `/researches/{id}`  **PUT**  Updates research
 ```javascript
 //Request
 {
@@ -108,7 +108,7 @@
   "research_id": "55e76e7b9591cc06082dcb32"
 }
 ```
-* `/researches`  **GET**   
+* `/researches`  **GET** List of all researches
 ``` javascript
 //Response 200:
 {
@@ -185,7 +185,7 @@
 }
 ```
 
-* `/researches/{id}/join` **POST**  
+* `/researches/{id}/join` **POST** Request ti join research
 ```javascript
 //Request
 {
@@ -197,7 +197,7 @@
 }
 ```
 
-* `/researches/{id}/invite` **POST** 
+* `/researches/{id}/invite` **POST** Invite person to join research
 ```javascript
 //Request
 {
@@ -309,30 +309,41 @@
 ``` javascript
 // Response 200: 
 {
-        "news":
-        [
-            {
-                "_id": "55bf7378b095cd8bc1fb81d4",
-                "body": "Some body 1",
-                "createBy": "55bf7032b095cd6b7d0346ac",
-                "created": "2015-08-03 16:58:16.982000",
-                "title": "Some title 1"
-            },
-            {
-                "_id": "55bf7382b095cd8bc1fb81d5",
-                "body": "Some body 2",
-                "createBy": "55bf7032b095cd6b7d0346ac",
-                "created": "2015-08-03 16:58:26.322000",
-                "title": "Some title 2"
-            },
-            {
-                "_id": "55bf73bbb095cd8bc1fb81d6",
-                "body": "Some body 3",
-                "createBy": "55bf7032b095cd6b7d0346ac",
-                "created": "2015-08-03 16:59:23.839000",
-                "title": "Some title 3"
-            }
-        ]
+  "news": [
+    {
+      "_id": "55e779049591cc1028c321fc",
+      "body": "body3",
+      "created": "2015-09-03 01:32:36",
+      "createdBy": {
+        "email": "m1@gmail.com",
+        "id": "55e76cea9591cc06082dcb2e",
+        "name": "User1"
+      },
+      "title": "title3"
+    },
+    {
+      "_id": "55e779149591cc1028c321fd",
+      "body": "body2",
+      "created": "2015-09-03 01:32:52",
+      "createdBy": {
+        "email": "m1@gmail.com",
+        "id": "55e76cea9591cc06082dcb2e",
+        "name": "User1"
+      },
+      "title": "title2"
+    },
+    {
+      "_id": "55e779199591cc1028c321fe",
+      "body": "body1",
+      "created": "2015-09-03 01:32:57",
+      "createdBy": {
+        "email": "m1@gmail.com",
+        "id": "55e76cea9591cc06082dcb2e",
+        "name": "User1"
+      },
+      "title": "title1"
+    }
+  ]
 }
 ```
 
