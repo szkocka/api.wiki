@@ -50,6 +50,7 @@
     "title": "title1",
     "tags": ["1", "2", "3"],
     "area": "area1",
+    "image_url": "http://srg-images.s3.amazonaws.com/55e87685b095cd2254187e91.jpg",
     "description": {
         "brief": "short1",
         "detailed": "long1"
