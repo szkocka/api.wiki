@@ -77,6 +77,7 @@
     "m2@gmail.com"
   ],
   "status": "active",
+  "image_url": "http://srg-images.s3.amazonaws.com/55e8771cb095cd2254187e93.jpg",
   "supervisor": {
     "email": "m1@gmail.com",
     "id": "55e76cea9591cc06082dcb2e",
@@ -98,6 +99,7 @@
     "title": "TestResearch2",
     "tags": ["t1", "t2"],
     "area": "area2",
+    "image_url": "http://srg-images.s3.amazonaws.com/55e8771cb095cd2254187e93.jpg",
     "description": {
         "brief": "Brief Desc 2",
         "detailed": "Detailed Desc 2"
@@ -117,6 +119,7 @@
     {
       "_id": "55e76e649591cc06082dcb31",
       "area": "area1",
+      "image_url": "http://srg-images.s3.amazonaws.com/55e8771cb095cd2254187e93.jpg",
       "created": "2015-09-03 00:47:16",
       "description": {
         "brief": "Brief Desc 1",
@@ -139,6 +142,7 @@
     {
       "_id": "55e76e7b9591cc06082dcb32",
       "area": "area1",
+      "image_url": "http://srg-images.s3.amazonaws.com/55e8771cb095cd2254187e93.jpg",
       "created": "2015-09-03 00:47:39",
       "description": {
         "brief": "Brief Desc 1",
@@ -163,6 +167,7 @@
     {
       "_id": "55e773689591cc06082dcb33",
       "area": "area2",
+      "image_url": "http://srg-images.s3.amazonaws.com/55e8771cb095cd2254187e93.jpg",
       "created": "2015-09-03 01:08:40",
       "description": {
         "brief": "Brief Desc 2",
