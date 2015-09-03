@@ -381,7 +381,10 @@
 }
 ```
 
+### Upload API
+
 * `/upload` **POST** Upload image
+
 ```javascript
 //Request: Image in 'form-data' under name 'file'
 
