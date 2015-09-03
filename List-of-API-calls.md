@@ -380,3 +380,13 @@
     "news_id": "55bf7350b095cd8bc1fb81d3"
 }
 ```
+
+* `/upload` **POST** Upload image
+```javascript
+//Request: Image in 'form-data' under name 'file'
+
+//Response 201:
+{
+  "url": "http://srg-images.s3.amazonaws.com/55e879beb095cdaadc637c9e.jpg"
+}
+```
